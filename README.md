@@ -1,4 +1,4 @@
-#🤖 Bobeshwar
+# 🤖 Bobeshwar
 Where Indian Culture Meets Robotics
 
 Bobeshwar is an interactive dancing robot designed to bring together Indian culture, robotics, music, and technology.
