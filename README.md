@@ -257,10 +257,6 @@ Final Circuit.png
 Use the diagram together with config.h to understand the current hardware connections.
 
 🚀 Getting Started
-1. Clone the repository
-git clone https://github.com/thegamer13real/Bobeshwar.git
-cd Bobeshwar
-2. Open the project
 
 Open:
 
@@ -268,7 +264,7 @@ Bobeshwar_robot_v0.1.ino
 
 in the Arduino IDE or another compatible Arduino development environment.
 
-3. Install the required libraries
+1. Install the required libraries
 
 The firmware uses libraries including:
 
@@ -279,7 +275,7 @@ DFPlayer Mini library
 
 Make sure the required libraries are installed before compiling.
 
-4. Check the configuration
+2. Check the configuration
 
 Open:
 
@@ -294,11 +290,11 @@ Servo limits
 Visitor distances
 Dance settings
 Audio timing
-5. Connect the hardware
+3. Connect the hardware
 
 Connect the controller, PCA9685, servos, sensors, DFPlayer Mini, and speaker according to the circuit diagram.
 
-6. Upload the firmware
+4. Upload the firmware
 
 Upload:
 
@@ -306,11 +302,11 @@ Bobeshwar_robot_v0.1.ino
 
 to the controller.
 
-7. Test Bobeshwar
+5. Test Bobeshwar
 
 After startup, the robot initializes its hardware and prints:
 
-Bob-eshwar is ready.
+Bobeshwar is ready.
 
 The robot can then begin its visitor interaction system.
 
